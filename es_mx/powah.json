@@ -1,6 +1,13 @@
 {
  "revisadas": {},
  "ia": {
+  "Right click to bind.": "Clic derecho para vincular.",
+  "Started linking ...": "Vinculación iniciada...",
+  "The reactor will stop when is full and start \nwhen has less than 70% of energy.": "El reactor se detendrá cuando esté lleno e iniciará \ncuando tenga menos del 70% de energía.",
+  "Use a Binding card on Enderman or Endermite.": "Usa una Tarjeta de vinculación en un enderman o un endermite.",
+  "Use a Photoelectric Pane on Enderman or Endermite.": "Usa un Panel fotoeléctrico en un enderman o un endermite.",
+  "Use an Aerial Pearl on Zombie or Husk.": "Usa una Perla aérea en un zombi o un disecado.",
+  "[SHIFT + CLICK] to apply.": "[SHIFT + CLIC] para aplicar.",
   "下界晶体块": "Bloque de cristal del Inframundo",
   "下界电容": "Capacitor del Nether",
   "充能": "Cargar",

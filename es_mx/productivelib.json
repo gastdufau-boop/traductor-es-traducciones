@@ -1,6 +1,9 @@
 {
  "revisadas": {},
  "ia": {
+  "Right click entities to add them to the filter.": "Haz clic derecho en las entidades para agregarlas al filtro.",
+  "Sneak right click on valid block to install or insert through the GUI": "Agáchate y haz clic derecho en un bloque válido para instalar o insértalo mediante la interfaz",
+  "To clear the filter, put it in the crafting grid.": "Para limpiar el filtro, colócalo en la cuadrícula de crafteo.",
   "升级基板": "Base de mejora",
   "升级：产量α": "Mejora: Productividad α",
   "升级：产量β": "Mejora: Productividad β",

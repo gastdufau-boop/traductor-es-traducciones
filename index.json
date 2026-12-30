@@ -10682,14 +10682,24 @@
    "ia": 22
   },
   "es_mx/@guideme__ae2__ae2guide.json": {
-   "hash": "2531c7204c72b772",
+   "hash": "7c6cf09372a13f80",
    "revisadas": 0,
-   "ia": 996
+   "ia": 1275
   },
   "es_mx/@guideme__extendedae__ae2guide.json": {
-   "hash": "064ccab771c3a39b",
+   "hash": "34b61d299fe6d34a",
    "revisadas": 0,
-   "ia": 152
+   "ia": 155
+  },
+  "es_mx/@guideme__megacells__ae2guide.json": {
+   "hash": "da76b18300fe79c2",
+   "revisadas": 0,
+   "ia": 54
+  },
+  "es_mx/@guideme__powah__guides__powah__book.json": {
+   "hash": "b0242d28b4bfff97",
+   "revisadas": 0,
+   "ia": 34
   },
   "es_mx/@manual__advancedtfctech__manual.json": {
    "hash": "42a84236ef28d19e",
@@ -10697,9 +10707,9 @@
    "ia": 27
   },
   "es_mx/@manual__immersiveengineering__manual.json": {
-   "hash": "41e0c10fd55cbbec",
+   "hash": "31c3070739f1b968",
    "revisadas": 0,
-   "ia": 76
+   "ia": 870
   },
   "es_mx/@manual__immersivegeology__manual.json": {
    "hash": "4923600024054a94",
@@ -10751,6 +10761,11 @@
    "revisadas": 0,
    "ia": 22
   },
+  "es_mx/@patchouli__buildinggadgets2__buildinggadgets2book.json": {
+   "hash": "16f75a96d6a3bb71",
+   "revisadas": 0,
+   "ia": 52
+  },
   "es_mx/@patchouli__chococraft__chocopedia.json": {
    "hash": "8b6d03cc15e7487d",
    "revisadas": 0,
@@ -10796,10 +10811,25 @@
    "revisadas": 0,
    "ia": 38
   },
+  "es_mx/@patchouli__industrialforegoing__industrial_foregoing.json": {
+   "hash": "dbafd8ff255fa1f6",
+   "revisadas": 0,
+   "ia": 94
+  },
   "es_mx/@patchouli__irons_spellbooks__iss_guide_book.json": {
    "hash": "5390bb8a579e6fde",
    "revisadas": 0,
    "ia": 89
+  },
+  "es_mx/@patchouli__justdirethings__justdirethingsbook.json": {
+   "hash": "dd3d5e549cff63ff",
+   "revisadas": 0,
+   "ia": 250
+  },
+  "es_mx/@patchouli__laserio__laseriobook.json": {
+   "hash": "a5528304d5f7010f",
+   "revisadas": 0,
+   "ia": 101
   },
   "es_mx/@patchouli__lexicon__lexicon.json": {
    "hash": "4a7ede79cd19b37f",
@@ -10822,9 +10852,14 @@
    "ia": 78
   },
   "es_mx/@patchouli__pneumaticcraft__book.json": {
-   "hash": "3fdf581ed8124e82",
+   "hash": "786ba4cf74bb3ff9",
    "revisadas": 0,
-   "ia": 1267
+   "ia": 1303
+  },
+  "es_mx/@patchouli__productivebees__guide.json": {
+   "hash": "bd20b03a8ba949e7",
+   "revisadas": 0,
+   "ia": 9
   },
   "es_mx/@patchouli__recrafted_creatures__creature_catalogue.json": {
    "hash": "ee763f16d89d9a37",
@@ -10990,6 +11025,11 @@
    "hash": "16362376475b0fb5",
    "revisadas": 0,
    "ia": 37
+  },
+  "es_mx/ae2wtlib_api.json": {
+   "hash": "beaf7f51eeb15a3c",
+   "revisadas": 0,
+   "ia": 2
   },
   "es_mx/aeinfinitybooster.json": {
    "hash": "435f36b2b818d7b0",
@@ -11201,6 +11241,11 @@
    "revisadas": 0,
    "ia": 8
   },
+  "es_mx/angelring.json": {
+   "hash": "317c83f8bc2d9512",
+   "revisadas": 0,
+   "ia": 12
+  },
   "es_mx/animal_feeding_trough.json": {
    "hash": "aec80fb1828a32c0",
    "revisadas": 0,
@@ -11337,9 +11382,9 @@
    "ia": 161
   },
   "es_mx/ars_elemental.json": {
-   "hash": "e286d336135d6a97",
+   "hash": "c4180240e99316d9",
    "revisadas": 0,
-   "ia": 513
+   "ia": 692
   },
   "es_mx/ars_fauna.json": {
    "hash": "64ffdd5e56bf97d4",
@@ -11756,6 +11801,11 @@
    "revisadas": 0,
    "ia": 723
   },
+  "es_mx/botanypots.json": {
+   "hash": "594e0dc86e729551",
+   "revisadas": 0,
+   "ia": 9
+  },
   "es_mx/bountiful.json": {
    "hash": "b0b5a3939e72e906",
    "revisadas": 0,
@@ -11772,9 +11822,9 @@
    "ia": 31
   },
   "es_mx/brandonscore.json": {
-   "hash": "d97dad9e1f970552",
+   "hash": "b4eb915092d08259",
    "revisadas": 0,
-   "ia": 94
+   "ia": 111
   },
   "es_mx/breezy.json": {
    "hash": "d79c9e326afa98a8",
@@ -11795,6 +11845,11 @@
    "hash": "a240063dead108a3",
    "revisadas": 0,
    "ia": 79
+  },
+  "es_mx/buildinggadgets2.json": {
+   "hash": "7d42b0e05d886eb9",
+   "revisadas": 0,
+   "ia": 9
   },
   "es_mx/bundle.json": {
    "hash": "f00df9c2e8c5108e",
@@ -12135,6 +12190,11 @@
    "hash": "5a9df1342d04c08d",
    "revisadas": 0,
    "ia": 9
+  },
+  "es_mx/codechickenlib.json": {
+   "hash": "1a194ff9aebac429",
+   "revisadas": 0,
+   "ia": 5
   },
   "es_mx/cold_sweat.json": {
    "hash": "aa5aca9cc0139636",
@@ -12931,6 +12991,11 @@
    "revisadas": 0,
    "ia": 2
   },
+  "es_mx/draconicevolution.json": {
+   "hash": "4535729ceb80f6ea",
+   "revisadas": 0,
+   "ia": 155
+  },
   "es_mx/draggable_lists.json": {
    "hash": "716a19a028b9494b",
    "revisadas": 0,
@@ -13152,9 +13217,9 @@
    "ia": 25
   },
   "es_mx/emi_loot.json": {
-   "hash": "cc210ac9ffe18f04",
+   "hash": "aa05e5ee1c11c4bc",
    "revisadas": 0,
-   "ia": 6
+   "ia": 11
   },
   "es_mx/emicompat.json": {
    "hash": "df9538e23e906972",
@@ -13187,9 +13252,9 @@
    "ia": 138
   },
   "es_mx/enchdesc.json": {
-   "hash": "538214e2d079a597",
+   "hash": "4b8a856ea06f01a6",
    "revisadas": 0,
-   "ia": 134
+   "ia": 137
   },
   "es_mx/enderdrives.json": {
    "hash": "6477118305a91910",
@@ -13345,6 +13410,11 @@
    "hash": "8122aee48c91b587",
    "revisadas": 0,
    "ia": 69
+  },
+  "es_mx/extendedcrafting.json": {
+   "hash": "3f6606f63a8560bf",
+   "revisadas": 0,
+   "ia": 30
   },
   "es_mx/extendedterminal.json": {
    "hash": "8da9d0825e8fe2dd",
@@ -13832,9 +13902,9 @@
    "ia": 3
   },
   "es_mx/guideme.json": {
-   "hash": "454fe7a619248c2b",
+   "hash": "93a19499fd24ae84",
    "revisadas": 0,
-   "ia": 7
+   "ia": 10
   },
   "es_mx/handcrafted.json": {
    "hash": "6d5f0532a0a95322",
@@ -13917,9 +13987,9 @@
    "ia": 6
   },
   "es_mx/hostilenetworks.json": {
-   "hash": "4606618177a727dc",
+   "hash": "5e97ff2cd24bef17",
    "revisadas": 0,
-   "ia": 13
+   "ia": 120
   },
   "es_mx/hourglass.json": {
    "hash": "ab34320227daf347",
@@ -14017,9 +14087,9 @@
    "ia": 19
   },
   "es_mx/immersiveengineering.json": {
-   "hash": "10aab7daafb9fb34",
+   "hash": "d5c4208af3d17a26",
    "revisadas": 0,
-   "ia": 733
+   "ia": 743
   },
   "es_mx/immersivegeology.json": {
    "hash": "07ad0a5da09f3519",
@@ -14052,9 +14122,9 @@
    "ia": 3
   },
   "es_mx/industrialforegoing.json": {
-   "hash": "5f22612b45bfd188",
+   "hash": "6fe0890527246f97",
    "revisadas": 0,
-   "ia": 174
+   "ia": 251
   },
   "es_mx/industrialforegoingsouls.json": {
    "hash": "351a29a1da993467",
@@ -14206,6 +14276,11 @@
    "revisadas": 0,
    "ia": 37
   },
+  "es_mx/jadebotanypotprogress.json": {
+   "hash": "c842a22d8f0e3799",
+   "revisadas": 0,
+   "ia": 6
+  },
   "es_mx/jags.json": {
    "hash": "14743e2bc87f16a8",
    "revisadas": 0,
@@ -14227,9 +14302,9 @@
    "ia": 3
   },
   "es_mx/jei.json": {
-   "hash": "bace84c6271c85c5",
+   "hash": "773f68967627d07c",
    "revisadas": 0,
-   "ia": 370
+   "ia": 385
   },
   "es_mx/jei_mekanism_multiblocks.json": {
    "hash": "d7ea1c19ab3c8841",
@@ -14260,6 +14335,11 @@
    "hash": "60ba9dc23837e880",
    "revisadas": 0,
    "ia": 12
+  },
+  "es_mx/justdirethings.json": {
+   "hash": "612c761082d884bf",
+   "revisadas": 0,
+   "ia": 11
   },
   "es_mx/justdynathings.json": {
    "hash": "aac2cd6cdf31c3c2",
@@ -14337,9 +14417,9 @@
    "ia": 26
   },
   "es_mx/kubejs.json": {
-   "hash": "1fd20543e42c9474",
+   "hash": "cdd152b0d33c90b3",
    "revisadas": 0,
-   "ia": 253
+   "ia": 272
   },
   "es_mx/kyrptconfig.json": {
    "hash": "0324c019e8f0a6c3",
@@ -14485,6 +14565,11 @@
    "hash": "6aed85cb4c24d015",
    "revisadas": 0,
    "ia": 10
+  },
+  "es_mx/libx.json": {
+   "hash": "bb97bc602222ddcb",
+   "revisadas": 0,
+   "ia": 7
   },
   "es_mx/libz.json": {
    "hash": "7c7861bc64a3e32f",
@@ -14786,15 +14871,20 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/mechanicals.json": {
+   "hash": "f7d76d219824edcc",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/mediumcore.json": {
    "hash": "f3b748a3cc75d4bd",
    "revisadas": 0,
    "ia": 3
   },
   "es_mx/megacells.json": {
-   "hash": "9832c7cf70ee4e5d",
+   "hash": "3aa0b68906546998",
    "revisadas": 0,
-   "ia": 105
+   "ia": 111
   },
   "es_mx/megaenderdrives.json": {
    "hash": "4bb3bddb3da66d73",
@@ -14802,9 +14892,9 @@
    "ia": 11
   },
   "es_mx/mekanism.json": {
-   "hash": "98b81471afd12605",
+   "hash": "cf7360fa2c0cb37e",
    "revisadas": 0,
-   "ia": 3
+   "ia": 534
   },
   "es_mx/mekanismadvancedgenerators.json": {
    "hash": "1f293017d854a537",
@@ -14817,9 +14907,9 @@
    "ia": 1
   },
   "es_mx/mekanismgenerators.json": {
-   "hash": "452882581037f1a0",
+   "hash": "dc5ed15c3c45dd6c",
    "revisadas": 0,
-   "ia": 6
+   "ia": 64
   },
   "es_mx/mekanismscience.json": {
    "hash": "f9c45277770ca46c",
@@ -14922,9 +15012,9 @@
    "ia": 28
   },
   "es_mx/mob_grinding_utils.json": {
-   "hash": "73a8abbd3b644387",
+   "hash": "a0b12e2184174587",
    "revisadas": 0,
-   "ia": 49
+   "ia": 123
   },
   "es_mx/mobhealthbar.json": {
    "hash": "147c42f12159f49e",
@@ -14957,9 +15047,9 @@
    "ia": 10
   },
   "es_mx/modern_industrialization.json": {
-   "hash": "c7c671ed6f5b5d55",
+   "hash": "2765063ae4011f8e",
    "revisadas": 0,
-   "ia": 99
+   "ia": 184
   },
   "es_mx/moderndynamics.json": {
    "hash": "d609ed431c63ce59",
@@ -14980,6 +15070,11 @@
    "hash": "fe5a7343852ad123",
    "revisadas": 0,
    "ia": 60
+  },
+  "es_mx/modonomicon.json": {
+   "hash": "1d7484018e264189",
+   "revisadas": 0,
+   "ia": 101
   },
   "es_mx/modopedia.json": {
    "hash": "64f9cb8940d0fa21",
@@ -15277,9 +15372,9 @@
    "ia": 1
   },
   "es_mx/occultism.json": {
-   "hash": "ff7aa38dfe76e8c6",
+   "hash": "9a145dc14ce4712f",
    "revisadas": 0,
-   "ia": 342
+   "ia": 1613
   },
   "es_mx/oceansdelight.json": {
    "hash": "0f9c11e2be1217cc",
@@ -15472,9 +15567,9 @@
    "ia": 50
   },
   "es_mx/pneumaticcraft.json": {
-   "hash": "79de056aac9348b6",
+   "hash": "e455647d2ec69e4f",
    "revisadas": 0,
-   "ia": 1995
+   "ia": 2249
   },
   "es_mx/pocketstorage.json": {
    "hash": "8395e321ec9b0706",
@@ -15512,9 +15607,9 @@
    "ia": 13
   },
   "es_mx/powah.json": {
-   "hash": "92820a0c25f9307a",
+   "hash": "045ba67d2f1b5e79",
    "revisadas": 0,
-   "ia": 149
+   "ia": 156
   },
   "es_mx/powergrid.json": {
    "hash": "489d98ef816dfec6",
@@ -15532,9 +15627,9 @@
    "ia": 83
   },
   "es_mx/productivebees.json": {
-   "hash": "8cca1270b3e997ef",
+   "hash": "5a39944a88a71a29",
    "revisadas": 0,
-   "ia": 754
+   "ia": 811
   },
   "es_mx/productivefarming.json": {
    "hash": "b2644eba68c758f1",
@@ -15542,14 +15637,14 @@
    "ia": 493
   },
   "es_mx/productivelib.json": {
-   "hash": "f0869bfcc35a40f7",
+   "hash": "442fa56f6298ba2c",
    "revisadas": 0,
-   "ia": 16
+   "ia": 19
   },
   "es_mx/productivemetalworks.json": {
-   "hash": "1ddac29edb493670",
+   "hash": "a5da425cbb133c34",
    "revisadas": 0,
-   "ia": 202
+   "ia": 247
   },
   "es_mx/profet_settings.json": {
    "hash": "cd18b395ed6e9858",
@@ -15725,6 +15820,11 @@
    "hash": "05a361a3989a9503",
    "revisadas": 0,
    "ia": 6
+  },
+  "es_mx/rechiseled.json": {
+   "hash": "10716d2e8489b985",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/recrafted_creatures.json": {
    "hash": "273f7ee70b760c39",
@@ -15986,6 +16086,11 @@
    "revisadas": 0,
    "ia": 10
   },
+  "es_mx/sauce.json": {
+   "hash": "916eddd942f5fab3",
+   "revisadas": 0,
+   "ia": 39
+  },
   "es_mx/sawmill.json": {
    "hash": "1f5550a1bac5c4ad",
    "revisadas": 0,
@@ -16171,6 +16276,11 @@
    "revisadas": 0,
    "ia": 6
   },
+  "es_mx/simplemagnets.json": {
+   "hash": "a252c895a5df0f10",
+   "revisadas": 0,
+   "ia": 4
+  },
   "es_mx/simply_skills_tweaks.json": {
    "hash": "5fbe4596451d6f35",
    "revisadas": 0,
@@ -16200,6 +16310,11 @@
    "hash": "4ece91f406b9dbbb",
    "revisadas": 0,
    "ia": 615
+  },
+  "es_mx/skyblockbuilder.json": {
+   "hash": "2ceee8c93093468b",
+   "revisadas": 0,
+   "ia": 18
   },
   "es_mx/sliceanddice.json": {
    "hash": "5daf9342ba389c44",
@@ -16872,9 +16987,9 @@
    "ia": 1
   },
   "es_mx/tipsmod.json": {
-   "hash": "07127a51373a840f",
+   "hash": "091ec44da7034b17",
    "revisadas": 0,
-   "ia": 5
+   "ia": 12
   },
   "es_mx/titamlib.json": {
    "hash": "26838c23339dd5de",
@@ -16882,9 +16997,9 @@
    "ia": 5
   },
   "es_mx/titanium.json": {
-   "hash": "c28d594ac6b2b9d0",
+   "hash": "b446a053c089447e",
    "revisadas": 0,
-   "ia": 8
+   "ia": 10
   },
   "es_mx/tmg.json": {
    "hash": "effc3c43b260164c",
@@ -16927,9 +17042,9 @@
    "ia": 4
   },
   "es_mx/torchmaster.json": {
-   "hash": "3531bf2a8f8aeda3",
+   "hash": "0bdc36615227752e",
    "revisadas": 0,
-   "ia": 14
+   "ia": 26
   },
   "es_mx/toybox.json": {
    "hash": "e2890371d4d65504",
@@ -17202,9 +17317,9 @@
    "ia": 146
   },
   "es_mx/wands.json": {
-   "hash": "5251f8d5a34cf15f",
+   "hash": "6f4fb5498a940aa4",
    "revisadas": 0,
-   "ia": 117
+   "ia": 118
   },
   "es_mx/wardentools.json": {
    "hash": "d568218b95b6dda8",

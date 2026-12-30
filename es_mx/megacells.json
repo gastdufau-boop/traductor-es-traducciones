@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
+  "%s not installed.": "%s no está instalado.",
   "16M MEGA化学品存储元件": "Componente de almacenamiento químico MEGA de 16M",
   "16M MEGA合成存储器": "Almacén de síntesis MEGA de 16M",
   "16M MEGA存储组件": "Componente de almacenamiento MEGA de 16M",
@@ -71,6 +72,7 @@
   "64M便携经验元件": "Celda de experiencia portátil de 64M",
   "64M便携魔力元件": "Celda de maná portátil de 64M",
   "64M便携魔源元件": "Celda de fuente portátil de 64M",
+  "A lot.": "Un montón.",
   "MEGA化学品元件外壳": "Carcasa de celda química MEGA",
   "MEGA合成单元": "Unidad de síntesis MEGA",
   "MEGA合成监控器": "Monitor de síntesis MEGA",
@@ -89,6 +91,10 @@
   "MEGA魔力元件外壳": "Carcasa de celda de maná MEGA",
   "MEGA魔源元件外壳": "Carcasa de celda de fuente MEGA",
   "ME元件坞": "Base para componentes ME",
+  "Not yet available.": "Aún no disponible.",
+  "Old red-purple colours for both AE2 and MEGA cell tiers.": "Antiguos colores rojo-púrpura para los niveles de células de AE2 y MEGA.",
+  "Provides 4 co-processing threads per block.": "Otorga 4 hilos de coprocesamiento por bloque.",
+  "Supports processing patterns only.": "Solo admite patrones de procesamiento.",
   "便携元件工作台": "Banco de trabajo de celdas portátil",
   "压缩卡": "Tarjeta de compresión",
   "启用": "Activado",

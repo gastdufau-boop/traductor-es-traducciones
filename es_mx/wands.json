@@ -102,6 +102,7 @@
   "Sophisticated Backpacks settings for this wand": "Configuración de Mochilas Avanzadas para esta varita",
   "Standard placement\nMinecraft decides orientation based on where you look": "Colocación estándar.\nMinecraft decide la orientación según dónde mires.",
   "Target air blocks instead of solid blocks": "Apuntar a bloques de aire en lugar de bloques sólidos.",
+  "Target air dist": "Dist. apuntar al aire",
   "Target air requires a block in offhand or palette": "Apuntar al aire requiere un bloque en la mano izquierda o en la paleta",
   "Tool nearly broken â€” Replace tool in wand [%s]": "Herramienta casi rota. Reemplaza la herramienta en la varita [%s]",
   "Unbound — assign a key in Controls": "No asignado: asigna una tecla en Controles",

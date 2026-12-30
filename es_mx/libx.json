@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Click to copy to clipboard.": "Haz clic para copiar al portapapeles.",
+  "Modified data of %s entities. (Warning: You modified player nbt)": "Se modificaron los datos de %s entidades. (Advertencia: modificaste el NBT de un(a) jugador(a))",
+  "Only Operators with permission level 4 can modify player NBT.": "Solo los operadores con nivel de permiso 4 pueden modificar el NBT de un(a) jugador(a).",
+  "Reloading all LibX client configs.": "Recargando todas las configuraciones de cliente de LibX.",
+  "Reloading all LibX common configs.": "Recargando todas las configuraciones comunes de LibX.",
+  "This type of component can't be edited.": "Este tipo de componente no se puede editar.",
+  "This value can't be edited through the GUI": "Este valor no se puede editar mediante la interfaz"
+ }
+}

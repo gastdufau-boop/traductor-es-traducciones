@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s Axis too large! Max size is: %d. Size was: %d": "¡El eje %s es demasiado grande! El tamaño máximo es: %d. El tamaño fue: %d",
+  "Area too large! Max size is: %d. Size was: %d": "¡Área demasiado grande! El tamaño máximo es: %d. El tamaño fue: %d",
+  "Copying Coordinates Failed.": "Error al copiar las coordenadas.",
+  "Name Required for Redprints. Please try again.": "Se requiere un nombre para los planos rojos. Vuelve a intentarlo.",
+  "Not enough energy for cut, need: %d. Have: %d": "No hay suficiente energía para cortar, se necesita: %d. Tienes: %d",
+  "This name is already in use, either delete it with commands or give a new name.": "Este nombre ya está en uso, elimínalo con comandos o escribe uno nuevo.",
+  "Tool already has cut data stored - click again to OVERWRITE this data": "La herramienta ya tiene datos de corte guardados; haz clic de nuevo para SOBREESCRIBIRLOS",
+  "Undo Failed: Chunks are not loaded (Too far away): %s": "Error al deshacer: los chunks no están cargados (demasiado lejos): %s",
+  "Use absolute mode to switch to block coordinates": "Usa el modo absoluto para cambiar a coordenadas de bloque"
+ }
+}

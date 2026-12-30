@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Can not grow in %d.": "No puede crecer en %d.",
+  "Found %d potential missing crops. This list is not exhaustive and may include false positives and false negatives. Clicking this message will copy the list to your clipboard.": "Se encontraron %d posibles cultivos faltantes. Esta lista no es exhaustiva y puede incluir falsos positivos y falsos negativos. Al hacer clic en este mensaje, se copiará la lista a tu portapapeles.",
+  "Found %d potential missing soils. This list is not exhaustive and may include false positives and false negatives. Click this message to copy the list to your clipboard.": "Se encontraron %d posibles suelos faltantes. Esta lista no es exhaustiva y puede incluir falsos positivos y falsos negativos. Haz clic en este mensaje para copiar la lista a tu portapapeles.",
+  "Generated %d crop files. Click to open directory.": "Se generaron %d archivos de cultivos. Haz clic para abrir el directorio.",
+  "No results were found.": "No se encontraron resultados.",
+  "Polished Blackstone Brick Hopper Botany Pot": "Maceta de botánica con tolva de ladrillo de piedra negra pulida",
+  "Polished Blackstone Brick Waxed Botany Pot": "Maceta botánica encerada de ladrillo de piedra negra pulida",
+  "Tested %d crops. Found %d errors! Details have been logged.": "Se probaron %d cultivos. ¡Se encontraron %d errores! Los detalles se registraron en el registro.",
+  "The item becomes effectively useless when used by players. Negates durability damage when used in a Botany Pot.": "El ítem se vuelve prácticamente inútil cuando lo usan los jugadores. Anula el daño de durabilidad al usarse en una maceta de botánica de terracota."
+ }
+}

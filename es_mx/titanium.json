@@ -1,6 +1,8 @@
 {
  "revisadas": {},
  "ia": {
+  "Granted reward to the server successfully": "Recompensa otorgada al servidor con éxito",
+  "Redstone Mode: Run with no redstone signal": "Modo de redstone: Funcionar sin señal de redstone",
   "启用": "Activado",
   "数量：": "Conteo:",
   "流体储罐": "Tanque de Fluidos",

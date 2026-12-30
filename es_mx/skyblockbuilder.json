@@ -1,0 +1,23 @@
+{
+ "revisadas": {},
+ "ia": {
+  "After saving, the selected positions would be deleted if this isn't checked": "Tras guardar, las posiciones seleccionadas se borrarán si esto no está marcado",
+  "Preview not accurate, detected errors in blocks or entities": "La vista previa no es precisa, se detectaron errores en bloques o entidades",
+  "Reset quest progression.": "Se reinició el progreso de las misiones.",
+  "Shift-left click to restore previous position configuration": "Shift + clic izquierdo para restaurar la configuración de posición anterior",
+  "Successfully claimed spawn chunks.": "Se reclamaron los chunks del spawn con éxito.",
+  "The name \"%s\" is too long! It needs to be at most %s characters long.": "¡El nombre \"%s\" es demasiado largo! Debe tener como máximo %s caracteres.",
+  "There is no spread defined.": "No hay dispersión definida.",
+  "This dump may contain personal data, including player names, UUIDs, and file system paths in the logs.": "Este volcado puede contener datos personales, incluidos nombres de Jugador(a)es, UUID y rutas del sistema de archivos en los registros.",
+  "This spread doesn't exist (on this team)!": "¡Esta dispersión no existe (en este equipo)!",
+  "This team doesn't have any spread.": "Este equipo no tiene ninguna dispersión.",
+  "This template doesn't exist.": "Esta plantilla no existe.",
+  "You are not allowed to perform this action.": "No tienes permiso para realizar esta acción.",
+  "You are not allowed to teleport to the spawn.": "No tienes permiso para teletransportarte al spawn.",
+  "You are not allowed to teleport while falling.": "No tienes permiso para teletransportarte mientras caes.",
+  "You cannot teleport to other teams.": "No puedes teletransportarte a otros equipos.",
+  "You cannot teleport to spawn.": "No puedes teletransportarte al spawn.",
+  "You do not have permission to create a data dump on the server.": "No tienes permiso para crear un volcado de datos en el servidor.",
+  "Your team doesn't have any of the required spreads.": "Tu equipo no tiene ninguna de las dispersiones requeridas."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Angel Ring": "Anillo de ángel",
+  "Angel Ring 3": "Anillo de ángel 3",
+  "Angel Ring drains it's durability over time while flying.": "El anillo de ángel consume su durabilidad con el tiempo mientras vuela.",
+  "Angel Ring drains player's XP over time while flying.": "El anillo de ángel consume el XP del jugador(a) con el tiempo mientras vuela.",
+  "Diamond Ring": "Anillo de diamante",
+  "Grants creative flight while in Ring slot.": "Otorga vuelo creativo mientras está en la ranura de anillo.",
+  "If player's XP reaches less than 1 level,": "Si el XP del jugador(a) llega a menos de 1 nivel,",
+  "Seems the magic has been restored. You can fly again!": "Parece que la magia se ha restaurado. ¡Puedes volar de nuevo!",
+  "You need to have XP to fly. Get more XP to fly again.": "Necesitas XP para volar. Consigue más XP para volver a volar.",
+  "Your Angel Ring has been shattered... :(": "Tu anillo de ángel se ha roto... :(",
+  "Your Angel Ring is running low on durability!": "¡Tu anillo de ángel tiene poca durabilidad!",
+  "magic will disappear and flight will not be possible.": "la magia desaparecerá y no será posible volar."
+ }
+}

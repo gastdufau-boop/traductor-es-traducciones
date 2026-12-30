@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Found %s entities.": "Se encontraron %s entidades.",
+  "Found no entities.": "No se encontraron entidades.",
+  "Killed %s entities.": "Se mataron %s entidades.",
+  "Performing GC..": "Ejecutando GC...",
+  "You cannot kill players with this command.": "No puedes matar jugadores con este comando."
+ }
+}
