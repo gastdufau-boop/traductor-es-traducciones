@@ -5066,6 +5066,11 @@
    "revisadas": 0,
    "ia": 6
   },
+  "es_es/acolyte.json": {
+   "hash": "5e79c2446471e48b",
+   "revisadas": 0,
+   "ia": 64
+  },
   "es_es/actuallyadditions.json": {
    "hash": "3e6bc8f04eccf009",
    "revisadas": 0,
@@ -6155,6 +6160,11 @@
    "hash": "c7612ecfe4297a5c",
    "revisadas": 0,
    "ia": 47
+  },
+  "es_es/companions.json": {
+   "hash": "ebc87add74b1ea08",
+   "revisadas": 0,
+   "ia": 41
   },
   "es_es/composite_material.json": {
    "hash": "53bb6ed2f7cab2ef",
@@ -7361,6 +7371,11 @@
    "revisadas": 0,
    "ia": 61
   },
+  "es_es/frierenvoid.json": {
+   "hash": "b6be9eb5fff5c12b",
+   "revisadas": 0,
+   "ia": 42
+  },
   "es_es/fromtheshadows.json": {
    "hash": "213b7690df346bd4",
    "revisadas": 0,
@@ -7547,9 +7562,9 @@
    "ia": 3
   },
   "es_es/grandsigil.json": {
-   "hash": "e47fa8f2207c2936",
+   "hash": "477f6ccd98d63fa9",
    "revisadas": 0,
-   "ia": 253
+   "ia": 312
   },
   "es_es/grapplemod.json": {
    "hash": "dafb503cc54a40f4",
@@ -8271,6 +8286,11 @@
    "revisadas": 0,
    "ia": 192
   },
+  "es_es/luminous_beasts.json": {
+   "hash": "2fe0ff564d93cb49",
+   "revisadas": 0,
+   "ia": 113
+  },
   "es_es/luminous_monsters.json": {
    "hash": "110a38c54fb970b7",
    "revisadas": 0,
@@ -8631,6 +8651,11 @@
    "revisadas": 0,
    "ia": 23
   },
+  "es_es/mo_bubbles.json": {
+   "hash": "e891983705411a17",
+   "revisadas": 0,
+   "ia": 48
+  },
   "es_es/mob-ai-tweaks.json": {
    "hash": "a656a642dcea51f7",
    "revisadas": 0,
@@ -8900,6 +8925,11 @@
    "hash": "152e8bdfba439181",
    "revisadas": 0,
    "ia": 159
+  },
+  "es_es/northfall.json": {
+   "hash": "5b65f93bd84136fd",
+   "revisadas": 0,
+   "ia": 1062
   },
   "es_es/not_enough_glyphs.json": {
    "hash": "1940f0b8bc7ecf01",
@@ -9635,6 +9665,11 @@
    "hash": "1912b5dc8be7d6f6",
    "revisadas": 0,
    "ia": 2
+  },
+  "es_es/signal_flares.json": {
+   "hash": "8e16041e9c1b5974",
+   "revisadas": 0,
+   "ia": 8
   },
   "es_es/silentgear.json": {
    "hash": "3701f4b19710af41",
@@ -10541,6 +10576,11 @@
    "revisadas": 0,
    "ia": 232
   },
+  "es_es/wings_of_fire.json": {
+   "hash": "466a7eb454e35be8",
+   "revisadas": 0,
+   "ia": 51
+  },
   "es_es/wirelesschargers.json": {
    "hash": "8d1dbca6a0a5f6b9",
    "revisadas": 0,
@@ -10555,6 +10595,11 @@
    "hash": "7a889860bb58a80b",
    "revisadas": 0,
    "ia": 16
+  },
+  "es_es/wizardcompanion.json": {
+   "hash": "4d0c44df65c69da1",
+   "revisadas": 0,
+   "ia": 92
   },
   "es_es/world.json": {
    "hash": "ca34f2396fa1576b",
