@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "64 block direction. This effect cannot stack": "cualquier dirección en 64 bloques. Este efecto no se acumula",
+  "Grants short range teleport through solid blocks": "Permite teletransportarse a corta distancia a través de bloques sólidos",
+  "When placed, grants creative flight in a 7x7 column": "Al colocarlo, otorga vuelo creativo en una columna de 7x7",
+  "When placed, increases explosion power by 30% in any": "Al colocarlo, aumenta el poder de las explosiones en un 30% en",
+  "When placed, mobs won't spawn in any 64 block direction": "Al colocarlo, las criaturas no aparecerán en un radio de 64 bloques"
+ }
+}

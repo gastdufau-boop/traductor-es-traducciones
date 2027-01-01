@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Eclipse clears and prevents all status effects": "El eclipse limpia y previene todos los efectos de estado",
+  "Eclipsed status effects are restored when Eclipse ends": "Los efectos de estado eclipsados se restauran cuando termina el eclipse",
+  "Fragility increases damage received from attacks": "La fragilidad aumenta el daño recibido por ataques",
+  "Increases damage taken.": "Aumenta el daño recibido.",
+  "Look in the direction you want the rocks to fire, then right-click": "Mira en la dirección en la que quieras disparar las rocas y haz clic derecho",
+  "Prevents all other status effects while active.": "Evita todos los demás efectos de estado mientras esté activo.",
+  "Use to inflict Mining Fatigue on nearby mobs": "Úsalo para infligir fatiga minera a las criaturas cercanas"
+ }
+}

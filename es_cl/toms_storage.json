@@ -73,6 +73,7 @@
   "Inventory Link Beacon Level Same Dimension": "Nivel de faro para enlazar inventario en la misma dimensión",
   "Inventory Linking range with beacons": "Rango de enlazamiento de inventario con faros",
   "Inventory Linking range with beacons\nValue of 0 disables this feature entirely": "Rango de enlace de inventario con faros\nValor de 0 desactiva esta función completamente",
+  "Item Stack Sync error": "Error de sincronización de pila de objetos",
   "Keep search: %s": "Mantener búsqueda: %s",
   "List of block ids ignored by the inventory connector": "Lista de identificadores de bloques ignorados por el conector de inventario",
   "List of mod ids whose blocks is ignored by the inventory connector": "Lista de identificadores de mods cuyos bloques son ignorados por el conector de inventario",
@@ -100,6 +101,9 @@
   "Smart features with %s: %s (May lag)": "Funciones inteligentes con %s: %s (Puede causar retraso)",
   "Sneak + Right Click on a terminal to bind it.\\Range: %d blocks\\The teminal's chunk has to be loaded": "Sneak + Haz clic derecho en una terminal para vincularla.\\Rango: %d bloques\\El chunk de la terminal debe estar cargado",
   "Some items may not be inserted into the crafting grid": "Algunos objetos pueden no poder insertarse en la cuadrícula de crafteo",
+  "Sort by Item ID": "Ordenar por ID de objeto",
+  "Sort by Item Type": "Ordenar por tipo de objeto",
+  "Sort by Space Efficiency": "Ordenar por eficiencia de espacio",
   "Store multiple variants of the same item": "Almacenar múltiples variantes del mismo objeto",
   "Sync search with %s: %s": "Sincronizar búsqueda con %s: %s",
   "Terminal out of range (Not Loaded)": "Terminal fuera de alcance (No Cargada)",
@@ -112,6 +116,7 @@
   "Tom's Simple Storage: Configurator Overlay": "Tom's Simple Storage: Overlay del configurador",
   "Unique items: %s": "Items únicos: %s",
   "Use multithreading to improve performance": "Usar hilos múltiples para mejorar el rendimiento",
+  "Used Slots: %d": "Espacios usados: %d",
   "Value of 0 disables this feature entirely": "Valor de 0 desactiva esta función completamente",
   "Vanilla Like Controls\\Pull one item: Right Click\\Transfer one item: Shift+Right Click": "Controles como Vanilla\\Extraer un objeto: Clic derecho\\Transferir un objeto: Shift + Clic derecho"
  }

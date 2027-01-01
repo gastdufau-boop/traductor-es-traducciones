@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Bypasses this number of enemy armor points": "Ignora esta cantidad de puntos de armadura del enemigo",
+  "Percent chance to negate incoming damage, with a flair": "Probabilidad porcentual de anular el daño recibido, con estilo",
+  "Percentage increase to Experience dropped from mobs and blocks": "Aumento porcentual de la Experiencia obtenida de entidades y bloques",
+  "Percentage increase to all projectile damage": "Aumento porcentual para todo el daño de proyectiles",
+  "Percentage increase to arrow-like projectiles": "Aumento porcentual para proyectiles similares a flechas",
+  "Percentage increase to critical hit multiplier": "Aumento porcentual para el multiplicador de golpe crítico"
+ }
+}

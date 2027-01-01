@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "BCLib could not create an automatic backup. It is safer to go back and create a manual backup of this world before applying fixes.": "BCLib no pudo crear una copia de seguridad automática. Es más seguro volver atrás y crear una copia de seguridad manual de este mundo antes de aplicar las correcciones.",
+  "Enable recipes for wooden utility blocks and show these blocks in Creative Mode.": "Habilita las recetas para bloques de utilidad de madera y Mostrar estos bloques en el modo creativo.",
+  "Enable utility variants made from vanilla wood, such as warped chests. Disable this option to let Woodworks or Quark supply their own variants.": "Habilita variantes de utilidad hechas con madera de vainilla, como los cofres deformes. Desactiva esta opción para permitir que Woodworks o Quark proporcionen sus propias variantes.",
+  "Enable wooden chair and stool recipes and show these blocks in Creative Mode.": "Habilita las recetas de sillas y taburetes de madera y Mostrar estos bloques en el modo creativo."
+ }
+}

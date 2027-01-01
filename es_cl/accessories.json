@@ -1,6 +1,11 @@
 {
  "revisadas": {},
  "ia": {
-  "Config Related Below": "Config relacionado abajo"
+  "A Scrollable Layout for Accessories Slots": "Una disposición deslizable para los espacios de accesorios",
+  "Config Related Below": "Config relacionado abajo",
+  "Move Side Widget to be with the Accessories Widget": "Mover el widget lateral para que esté junto al widget de accesorios",
+  "Move Side widget to be opposite to Accessories Widget": "Mover el widget lateral para que esté opuesto al widget de accesorios",
+  "Only living entities may be affected by this command, but the provided selector includes non living entities": "Solo las entidades con vida pueden ser afectadas por este comando, pero el selector proporcionado incluye entidades sin vida",
+  "Slider used to adjust Column amount for Accessories Layout": "Deslizante usado para ajustar la cantidad de columnas para la disposición de accesorios"
  }
 }

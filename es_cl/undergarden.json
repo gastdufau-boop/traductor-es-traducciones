@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s succumbed to the Utheric Infection whilst trying to escape %2$s": "%1$s sucumbió a la Infección utérica mientras intentaba escapar de %2$s",
+  "%s targets were not affected as they are immune to infection": "%s objetivos no fueron afectados ya que son inmunes a la infección",
+  "Break through the Dreadrock barrier at the bottom of the Undergarden and enter the Depths...": "Rompe la barrera de Rocaterror en el fondo del Undergarden y entra a las Profundidades...",
+  "Contract the Utheric Infection. Don't let it get out of control!": "Contrae la Infección utérica. ¡No dejes que se salga de control!",
+  "Create the Infuser.": "Crea el Infusor.",
+  "Find a Denizen Camp.": "Encuentra un campamento de Habitantes.",
+  "Find a way to hold back the Utheric Infection.": "Encuentra una forma de contener la Infección utérica.",
+  "Obtain a Cloggrum Battleaxe from a Forgotten carrying one.": "Obtén un Hacha de Batalla Cloggrum de un Olvidado que lleve una.",
+  "Obtain a Mysterious Mask from a Denizen.": "Obtén una Máscara misteriosa de un Habitante.",
+  "Reduces the amount of Utheric Infection an entity has per second. Amount removed scales with potion level.": "Reduce la cantidad de Infección utérica que tiene una entidad por segundo. La cantidad eliminada escala con el nivel de la Poción.",
+  "Slows the victim down and causes them to visually shake.": "Ralentiza a la víctima y hace que tiemble visualmente.",
+  "Upset all of the Denizens around you by destroying their campfire.": "Haz enojar a todos los Habitantes a tu alrededor destruyendo su fogata."
+ }
+}

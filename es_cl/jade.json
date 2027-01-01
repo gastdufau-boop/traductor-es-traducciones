@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Better accuracy when the player is moving.": "Mejor precisión cuando el(la) jugador(a) se está moviendo.",
+  "Better compatibility with other mods that modify the behavior of the camera.": "Mejor compatibilidad con otros mods que modifican el comportamiento de la cámara.",
+  "Enable accessibility features for displaying and narrating more details. You can then control more details in the Plugin Settings.": "Activar funciones de accesibilidad para mostrar y narrar más detalles. Después puedes controlar más detalles en la configuración de complementos.",
+  "Hide the tooltip on most GUI displays.": "Ocultar la descripción flotante en la mayoría de las interfaces.",
+  "Invalid value found. Please correct it before saving.": "Se encontró un valor inválido. Corrígelo antes de guardar.",
+  "Only show fluid when there is no other target.": "Solo mostrar fluido cuando no haya otra diana."
+ }
+}

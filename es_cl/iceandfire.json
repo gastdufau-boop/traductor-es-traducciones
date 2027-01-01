@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Dragon need to see this block to power the forge": "El dragón necesita ver este bloque para activar la forja",
+  "Get the location of the nearest wild living dragon in 500 blocks (Creative Mode Only)": "Obtiene la ubicación del dragón vivo salvaje más cercano en un radio de 500 bloques (Solo en modo creativo)",
+  "Ported from mod Ice and Fire: Dragonseeker by Syrikal": "Adaptado del mod Ice and Fire: Dragonseeker por Syrikal",
+  "This is the core of forge, all items put in here": "Este es el núcleo de la forja, todos los objetos se colocan aquí",
+  "This item require Farmer's Delight to craft": "Este objeto requiere Farmer's Delight para craftearse",
+  "Track the nearest living dragon in 200 blocks": "Rastrea al dragón vivo más cercano en un radio de 200 bloques",
+  "Track the nearest wild living dragon in 300 blocks": "Rastrea al dragón vivo salvaje más cercano en un radio de 300 bloques",
+  "You can open the forge by clicking blocks at the center of each face": "Puedes abrir la forja haciendo clic en los bloques del centro de cada cara",
+  "You need the correct type of dragons to power the forge": "Necesitas el tipo correcto de dragón para activar la forja"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Filters by whether an entity is bleeding or not": "Filtra según si una entidad está sangrando o no",
+  "Only the players within the render distance of injured people receive the bleeding messages.": "Solo los jugadores dentro de la distancia de renderizado de las personas heridas reciben los mensajes de sangrado.",
+  "Use %sx '%s' to revive yourself": "Usa %sx '%s' para revivirte",
+  "Wait for help or hold '%s' for %s seconds to give up": "Espera ayuda o mantén presionado '%s' durante %s segundos para rendirte",
+  "You are not in the same team.": "No están en el mismo equipo."
+ }
+}

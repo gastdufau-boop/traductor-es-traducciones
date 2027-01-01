@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds a button to the top right of the main menu screen to open a menu selection screen": "Agrega un botón en la esquina superior derecha del menú principal para abrir una pantalla de selección de menús",
+  "Determines whether the Menu API is enabled or not": "Determina si la API de menús está habilitada o no",
+  "Please wait before toggling World preview": "Por favor, espera antes de cambiar la vista previa del mundo",
+  "Sets the current active menu title screen": "Define el título del menú activo actual en la pantalla de título"
+ }
+}

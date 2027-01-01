@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Armor": "Armadura",
+  "Born in Configuration": "Born in Configuration",
+  "Can Spawn": "Puede aparecer",
+  "Default": "Predeterminado",
+  "Default (%s)": "Predeterminado (%s)",
+  "General": "General",
+  "Mobs": "Criaturas",
+  "Most changes apply right away, but restarting the game after changing the config is recommended.": "La mayoría de los cambios se aplican de inmediato, pero se recomienda reiniciar el juego después de cambiar la configuración.",
+  "Reset to default": "Restablecer a predeterminado",
+  "Search...": "Buscar...",
+  "Weapons": "Armas",
+  "You are connected to a server, so its config can only be changed on the server itself.": "Estás conectado a un servidor, por lo que su configuración solo se puede cambiar en el servidor."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Added gateway connection.": "Conexión de portal añadida.",
+  "Automatic portal generation is disabled.": "La generación automática de portales está desactivada.",
+  "Automatic portal generation: %s.": "Generación automática de portales: %s.",
+  "Gateway": "Portal",
+  "Gateway at %s points to %s.": "El portal en %s apunta a %s.",
+  "Gateway start is in another dimension. Run /gateway start here first.": "El inicio del portal está en otra dimensión. Ejecuta /gateway start aquí primero.",
+  "Gateway start set to %s.": "Inicio del portal establecido en %s.",
+  "Look at a gateway block first.": "Mira hacia un bloque de portal primero.",
+  "No saved gateway connection for %s.": "No hay ninguna conexión de portal guardada para %s.",
+  "Run /gateway start first.": "Ejecuta /gateway start primero.",
+  "Still loading...": "Cargando todavía...",
+  "The destination is outside the world border.": "El destino está fuera de los límites del mundo."
+ }
+}
