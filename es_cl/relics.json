@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "+%1$s experience points for each activation of the %2$s ability on an undead enemy that is not yet burning.": "+%1$s puntos de experiencia por cada activación de la habilidad %2$s en un enemigo no-muerto que aún no esté ardiendo.",
+  "+%1$s experience points for each activation of the %2$s ability.": "+%1$s puntos de experiencia por cada activación de la habilidad %2$s.",
+  "Has 2 toggleable modes: Holiness and Unholiness. In the red Holiness mode, steals %1$s%% of the healing from visible entities within a radius of %3$s blocks and transfers it to the relic's wearer. In the blue Unholiness mode, deals damage to all visible entities within the same radius equal to %2$s%% of the healing received by the relic's wearer.": "Tiene 2 modos alternables: Santidad y Profanidad. En el modo rojo de Santidad, roba %1$s%% de la curación de las entidades visibles en un radio de %3$s bloques y se la transfiere al portador de la reliquia. En el modo azul de Profanidad, inflige daño a todas las entidades visibles dentro del mismo radio equivalente a %2$s%% de la curación recibida por el portador de la reliquia.",
+  "Ignites undead enemies for 10 seconds and increases damage dealt to them by %1$s%%.": "Prende fuego a los enemigos no-muertos durante 10 segundos y aumenta el daño infligido a ellos en %1$s%%.",
+  "Killing a target grants the relic's wearer a temporary stacking immortality effect for %2$s seconds, up to a maximum of %1$s seconds.": "Eliminar una diana le otorga al portador de la reliquia un efecto temporal y acumulable de inmortalidad durante %2$s segundos, hasta un máximo de %1$s segundos."
+ }
+}

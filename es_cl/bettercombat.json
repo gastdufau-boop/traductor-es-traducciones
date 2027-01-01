@@ -1,0 +1,6 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Weapons with an ID that matches this regex can always mine blocks, even when 'Mine with weapons' is disabled": "Las armas con un ID que coincida con esta expresión regular siempre podrán minar bloques, incluso cuando 'Minar con armas' esté desactivado"
+ }
+}

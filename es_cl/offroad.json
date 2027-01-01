@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "...and drops are collected into the drill Storage automatically": "...y los objetos obtenidos se recolectan automáticamente en el almacenamiento de la broca",
+  "...and spins at 0.25x the provided Rotational Speed": "...y gira a 0.25x de la velocidad de rotación proporcionada",
+  "Attached structure does not include any _Rock Cutting_ _Wheels_:\nA minimum of _one_ is required.": "La estructura conectada no incluye ninguna _rueda_ de _corte de roca_:\nSe requiere un mínimo de _una_.",
+  "Attached structure does not include any _inventory_ blocks.": "La estructura conectada no incluye ningún bloque de _inventario_.",
+  "Borehead Bearings attach to the block in front of them": "Los rodamientos de Borehead se conectan al bloque frente a ellos",
+  "Mounts _wheel-like_ items to allow for ground travel.": "Soporta objetos _similares a ruedas_ para permitir el desplazamiento por tierra.",
+  "Must be placed on the front of a Wheel Mount!": "¡Debe colocarse en la parte delantera de un soporte de rueda!",
+  "Rock Cutting Wheels will automatically attach to blocks and each other without need of Super Glue": "Las ruedas de corte de roca se conectarán automáticamente a los bloques y entre sí sin necesidad de La Gotita",
+  "The Borehead Bearing reverses the direction of Rotation...": "El rodamiento de Borehead invierte la dirección de rotación...",
+  "The mining speed depends on the Rotational Input...": "La velocidad de minería depende de la entrada de rotación...",
+  "The more blocks a Borehead Bearing attempts to break, the slower it will operate": "Cuantos más bloques intente romper un rodamiento de Borehead, más lento funcionará",
+  "There is _insufficient_ _storage_ to gather more blocks. _Remove_ excess items in order to continue excavating.": "Hay _almacenamiento_ _insuficiente_ para juntar más bloques. _Saca_ los ítems sobrantes para seguir excavando.",
+  "This contraption is unable to excavate.": "Este artefacto no puede excavar.",
+  "To remedy this, items can be extracted directly from the Borehead Bearing": "Para solucionar esto, los objetos se pueden extraer directamente desde el rodamiento de Borehead",
+  "Unlike regular Drills, Rock Cutting Wheels break blocks in a range around themselves": "A diferencia de las brocas normales, las ruedas de corte de roca rompen bloques en un área a su alrededor",
+  "Using Borehead Bearings and Rock Cutting Wheels": "Uso de rodamientos de Borehead y ruedas de corte de roca",
+  "Using multiple Borehead Bearings can offset this": "Usar varios rodamientos de Borehead puede contrarrestar esto",
+  "When a Storage Container and Rock Cutting Wheels are present, it can be used as a Drill": "Cuando hay un contenedor de almacenamiento y ruedas de corte de roca, se puede usar como una broca",
+  "When the drill Storage is full, it will be unable to continue breaking blocks": "Cuando el almacenamiento de la broca esté lleno, no podrá seguir rompiendo bloques",
+  "_Brakes_ the attached wheel, _increasing friction_.": "_Frena_ la rueda conectada, _aumentando la fricción_.",
+  "_Places_ the tire on the mount.": "_Coloca_ el neumático en el soporte.",
+  "_Steers_ the wheel toward the _side the signal is from_.": "_Gira_ la rueda hacia el _lado de donde viene la señal_."
+ }
+}

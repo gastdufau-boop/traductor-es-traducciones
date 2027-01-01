@@ -17,6 +17,10 @@
   "Ice Block Particules": "Partículas de bloque de hielo",
   "Infernal Dragon": "Dragón infernal",
   "Infernal Dragon Spawn Egg": "Huevo de generación de dragón infernal",
+  "Kill Nerakyss, the Kraken, without getting hit": "Mata a Nerakyss, el Kraken, sin recibir daño",
+  "Kill Sirok, the Sandworm, without getting hit": "Mata a Sirok, la lombriz de arena, sin recibir daño",
+  "Kill the Infernal Dragon without getting hit": "Mata al dragón infernal sin recibir daño",
+  "Kill the Underworld Knight without getting hit": "Mata al caballero del inframundo sin recibir daño",
   "Knight Sword": "Espada de caballero",
   "Placeholder": "Marcador de posición",
   "Sandworm": "Gusano de arena",
@@ -28,12 +32,15 @@
   "TP Stick": "Palo de teletransporte",
   "Tall Chandelier": "Candelabro alto",
   "Tall Soul Chandelier": "Candelabro de alma alto",
+  "The Dragon Tower is protected by ancient magic!": "¡La torre del dragón está protegida por magia ancestral!",
   "Undead Arena Loot": "Botín de la arena de no-muertos",
   "Underworld Knight": "Caballero del inframundo",
   "Underworld Knight Spawn Egg": "Huevo de generación de caballero del inframundo",
   "Yeti": "Yeti",
   "Yeti Spawn Egg": "Generar Yeti",
   "Yeti Spawner": "Generador de yeti",
+  "§9Hook yourself to block, or an entity to yourself.": "§9Gánchate a un bloque, o una entidad hacia ti.",
+  "§9Summon tentacles to fight enemies.": "§9Invoca tentáculos para luchar contra los enemigos.",
   "§eDragon Skull": "§eCráneo de dragón"
  }
 }

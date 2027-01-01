@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Cleared all post processing for %d players": "Se limpió todo el posprocesamiento para %d jugadores",
+  "Disabled the following dynamic buffers: %s": "Se desactivaron los siguientes búferes dinámicos: %s",
+  "Displays the \"Alt\" version of render targets": "Muestra la versión \"Alt\" de los objetivos de renderizado",
+  "Enabled the following dynamic buffers: %s": "Se activaron los siguientes búferes dinámicos: %s",
+  "Failed to clear post processing for players": "No se pudo limpiar el posprocesamiento para los jugadores",
+  "Failed to remove post processing from players": "No se pudo eliminar el posprocesamiento de los jugadores",
+  "Max Transform Feedback Interleaved Components: %s": "Máximo de componentes intercalados de Transform Feedback: %s",
+  "Max Transform Feedback Separate Attributes: %s": "Máximo de atributos separados de Transform Feedback: %s",
+  "Max Transform Feedback Separate Components: %s": "Máximo de componentes separados de Transform Feedback: %s",
+  "Overrides the resource in a selected pack": "Sobrescribe el recurso en un paquete seleccionado",
+  "Search...": "Buscar..."
+ }
+}

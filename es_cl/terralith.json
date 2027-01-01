@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A set of four season-themed biomes generating as sky islands above deep oceans.": "Un conjunto de cuatro biomas temáticos de estaciones que se generan como islas flotantes sobre océanos profundos.",
+  "Allows some items crafted with cobblestone to be crafted with alternate stones, and adds a recipe for converting stone slabs to cobblestone.": "Permite que algunos objetos crafteados con adoquín se puedan craftear con piedras alternativas, y añade una receta para convertir losas de piedra en adoquín.",
+  "Changes fog distance and color is some biomes, such as swamps and caves.": "Cambia la distancia y el color de la niebla en algunos biomas, como pantanos y cuevas.",
+  "Follows Vanilla behavior and generates small blobs of granite, andesite, and diorite throughout the underground.": "Sigue el comportamiento de Vanilla y genera pequeñas acumulaciones de granito, andesita y diorita por todo el subsuelo.",
+  "In biomes with surface stone, stone slabs will generate to smooth the terrain.": "En biomas con piedra en la superficie, se generarán losas de piedra para suavizar el terreno.",
+  "Shows a toast when creating a new world, giving discord link and warning about difficulties when trying to uninstall.": "Muestra una tostada al crear un mundo nuevo, con un enlace a Discord y una advertencia sobre las dificultades al intentar desinstalar.",
+  "Spawns custom structures, such as Fortified Villages and Mage Towers.": "Genera estructuras personalizadas, como aldeas fortificadas y torres de magos.",
+  "This config is universal and will be applied whenever you load into a world, with generation configs taking effect in newly loaded chunks.": "Esta configuración es universal y se aplicará siempre que cargues un mundo, y las configuraciones de generación surtirán efecto en los chunks recién cargados."
+ }
+}

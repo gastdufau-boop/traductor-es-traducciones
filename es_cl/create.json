@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Searching in the Recipe viewer will be mirrored by the Stock Keeper": "Las búsquedas en el visor de recetas se reflejarán en el administrador de stock",
+  "Searching in the Stock keeper will be mirrored by the Recipe Viewer": "Las búsquedas en el administrador de stock se reflejarán en el visor de recetas",
+  "Stock Keeper and Recipe Viewer searches are kept independent": "Las búsquedas del administrador de stock y del visor de recetas se mantienen independientes",
+  "The Stock keeper and Recipe Viewer searches will be synchronised": "Las búsquedas del administrador de stock y del visor de recetas se sincronizarán"
+ }
+}

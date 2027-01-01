@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s selected interaction point(s) removed due to not being anchored": "Se eliminaron %1$s punto(s) de interacción seleccionado(s) por no estar anclados",
+  "%1$s selected interaction point(s) removed due to range limitations or not being anchored.": "Se eliminaron %1$s punto(s) de interacción seleccionado(s) debido a limitaciones de rango o por no estar anclados.",
+  "%s force-loading ticket(s) were found for %s sub-level(s) in %s:": "Se encontraron %s ticket(s) de carga forzada para %s subnivel(es) en %s:",
+  "%s has the following auxiliary sub-level data: %s": "%s tiene los siguientes datos de subnivel auxiliares: %s",
+  "%s on sub-level %s after scale factor of %s is %s": "%s en el subnivel %s después del factor de escala de %s es %s",
+  "Added force-loading tickets for %s sub-level(s)": "Se agregaron tickets de carga forzada para %s subnivel(es)",
+  "Assembled %s connected blocks to a new sub-level": "Se ensamblaron %s bloques conectados en un nuevo subnivel",
+  "Assembled a radius with %s blocks to a new sub-level": "Se ensambló un radio con %s bloques en un nuevo subnivel",
+  "Assembled a range with %s blocks to a new sub-level": "Se ensambló un rango con %s bloques en un nuevo subnivel",
+  "Assembled a region %s blocks to a new sub-level": "Se ensambló una región de %s bloques en un nuevo subnivel",
+  "Cannot mirror schematics containing sub-levels!": "¡No se pueden espejar los esquemáticos que contienen subniveles!",
+  "Couldn't assemble sub-level, no valid blocks found": "No se pudo ensamblar el subnivel, no se encontraron bloques válidos",
+  "Couldn't assemble sub-level, too many blocks (maximum %s)": "No se pudo ensamblar el subnivel, hay demasiados bloques (máximo %s)",
+  "Couldn't find sub-level container for this level!": "¡No se pudo encontrar el contenedor de subnivel para este nivel!",
+  "Couldn't find sub-level physics system for this level!": "¡No se pudo encontrar el sistema de físicas del subnivel para este nivel!",
+  "Couldn't shatter into sub-levels, no valid blocks found": "No se pudo destrozar en subniveles, no se encontraron bloques válidos",
+  "Couldn't shatter into sub-levels, too many blocks (maximum %s)": "No se pudo destrozar en subniveles, hay demasiados bloques (máximo %s)",
+  "Expected sorting type of either nearest or furthest": "Se esperaba un tipo de ordenamiento de más cercano o más lejano",
+  "How many times the physics simulation is stepped in every second. Higher values will be significantly more performance intensive, but will have higher accuracy.": "Cuántas veces se ejecuta la simulación de física por segundo. Los valores más altos consumirán muchos más recursos, pero tendrán mayor precisión.",
+  "No force-loading tickets were found in %s": "No se encontraron tickets de carga forzada en %s",
+  "Only one sub-level is allowed, but the provided selector allows more than one": "Solo se permite un subnivel, pero el selector proporcionado permite más de uno",
+  "Removed force-loading tickets for %s sub-level(s)": "Se eliminaron los tickets de carga forzada para %s subnivel(es)",
+  "Shattered %s connected blocks into new sub-levels": "Se destrozaron %s bloques conectados en nuevos subniveles",
+  "Shattered a radius with %s blocks into new sub-levels": "Se destrozó un radio con %s bloques en nuevos subniveles",
+  "Shattered a range with %s blocks into new sub-levels": "Rango con %s bloques destrozado en nuevos subniveles",
+  "Shattered a region with %s blocks into new sub-levels": "Región con %s bloques destrozada en nuevos subniveles",
+  "Sub-Level Settings...  ": "Configuración de subniveles...  ",
+  "Teleported %s to %.2f, %.2f, %.2f facing %.2f, %.2f": "Se teletransportó a %s a %.2f, %.2f, %.2f mirando hacia %.2f, %.2f"
+ }
+}

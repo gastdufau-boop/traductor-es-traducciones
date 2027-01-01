@@ -1,0 +1,21 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Changes the particle size of the liquid.": "Cambia el tamaño de partícula del líquido.",
+  "Changes the surface smoothness. Higher is more GPU compute intensive.": "Cambia la suavidad de la superficie. Un valor más alto consume más recursos de la GPU.",
+  "Comments are written like strings because JSON's limits": "Los comentarios se escriben como cadenas debido a los límites de JSON",
+  "Do you really want to reset your block settings?": "¿De verdad quieres restablecer la configuración de bloques?",
+  "Do you really want to reset your cloth settings?": "¿De verdad quieres restablecer la configuración de tela?",
+  "Do you really want to reset your collapse settings?": "¿De verdad quieres restablecer la configuración de colapso?",
+  "Do you really want to reset your dynamic block settings?": "¿De verdad quieres restablecer la configuración de bloques dinámicos?",
+  "Do you really want to reset your general settings?": "¿De verdad quieres restablecer la configuración general?",
+  "Do you really want to reset your mob settings?": "¿De verdad quieres restablecer la configuración de criaturas?",
+  "Do you really want to reset your projectile settings?": "¿De verdad quieres restablecer la configuración de proyectiles?",
+  "Do you really want to reset your sound settings?": "¿De verdad quieres restablecer la configuración de sonido?",
+  "EVERY STRING IS LOCATED IN THE FILE LIKE IT IS IN-GAME. ORDER: RIGHT, LEFT, DOWN": "CADA CADENA ESTÁ UBICADA EN EL ARCHIVO TAL CUAL ESTÁ EN EL JUEGO. ORDEN: DERECHA, IZQUIERDA, ABAJO",
+  "GPU physics are now enabled and might have issues with other parts of the mod (or decreased performance overall). Type /liquid help in the chat to check the commands to spawn liquids! This feature is in BETA and only intended for cinematics/testing right now.": "¡Las físicas de la GPU ahora están activadas y podrían presentar problemas con otras partes del mod (o un menor rendimiento general). Escribe /liquid help en el chat para ver los comandos y generar líquidos! Esta función está en BETA y solo está pensada para cinemáticas o pruebas por ahora.",
+  "High quality liquids simulated on your GPU. High performance impact. Commands for spawning liquids are below when enabled.": "Líquidos de alta calidad simulados en tu GPU. Gran impacto en el rendimiento. Los comandos para generar líquidos aparecen abajo cuando se activa.",
+  "You need to be in the main menu to change this setting.": "Debes estar en el menú principal para cambiar esta configuración.",
+  "You need to be in the main menu to change this setting. Only Nvidia GPUs on Windows and Linux are supported!": "Debes estar en el menú principal para cambiar esta configuración. ¡Solo se admiten tarjetas gráficas Nvidia en Windows y Linux!"
+ }
+}

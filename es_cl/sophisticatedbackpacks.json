@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
+  "Adds a sleeping bag to your backpack\nLets you place it on the ground and sleep in it": "Añade un saco de dormir a tu mochila\nTe permite colocarlo en el suelo y dormir en él",
   "Chipped Alchemy Bench in an upgrade tab": "Banco de Alquimia Chipped en una pestaña de mejora",
   "Chipped Carpenters Workbench in an upgrade tab": "Mesa de Carpintería Chipped en una pestaña de mejora",
   "Chipped Glassblower in an upgrade tab": "Vidriero Chipped en una pestaña de mejora",
@@ -16,16 +17,26 @@
   "Divides the number of stacks that can fit in a slot by 16": "Divide la cantidad de stacks que caben en una slot por 16",
   "Divides the number of stacks that can fit in a slot by 32": "Divide la cantidad de stacks que caben en una slot por 32",
   "Divides the number of stacks that can fit in a slot by 8": "Divide la cantidad de stacks que caben en una slot por 8",
+  "Look at a nearby surface to place the backpack and sleeping bag.": "Mira a una superficie cercana para colocar la mochila y el saco de dormir.",
   "Makes all items in backpack infinite\nAll players can set infinite items and break or pickup backpack": "Hace que todos los items en la mochila sean infinitos\nTodos los jugadores pueden establecer items infinitos y romper o recoger la mochila",
   "Makes all items in backpack infinite\nOnly admins can set infinite items and break or pickup backpack": "Hace que todos los objetos en la mochila sean de Infinidad\nSolo los administradores pueden establecer objetos de Infinidad y romper o recoger la mochila",
+  "No safe space for the backpack and sleeping bag was found.": "No se encontró un lugar seguro para la mochila y el saco de dormir.",
   "Only Admins can break backpack with Infinity Upgrade": "Solo los administradores pueden romper la mochila con Mejora de Infinidad",
   "Only Admins can pickup backpack with Infinity Upgrade": "Solo los administradores pueden recoger la mochila con Mejora de Infinidad",
+  "Pick up the sleeping bag before removing its upgrade.": "Recoge el saco de dormir antes de quitar su mejora.",
   "Portable Jukebox with support for more music discs\nAlso more playback options": "Tocadiscos portátil con soporte para más discos musicales\nTambién más opciones de reproducción",
   "Raises the stack size limit to 2,147,483,647": "Aumenta el límite de stacks a 2.147.483.647",
+  "Sleeping bags cannot be used in this dimension.": "Los sacos de dormir no se pueden usar en esta dimensión.",
   "Smithing": "Herrería",
   "Smithing Table in an upgrade tab": "Mesa de Herrería en una pestaña de mejora",
+  "Someone is using this sleeping bag.": "Alguien está usando este saco de dormir.",
   "Sophisticated Backpacks": "Sophisticated Backpacks",
+  "Templates require a Backpack-primary linked storage group": "Las plantillas requieren un grupo de almacenamiento vinculado con mochila principal",
+  "There is no safe space to sleep or wake here.": "No hay un lugar seguro para dormir o levantarse aquí.",
   "There's already Everlasting Upgrade in another upgrade slot": "Ya existe una Mejora de la Eternidad en otra ranura de mejora",
-  "There's no place for item in hand in either backpack or player's inventory": "No hay espacio para el objeto en mano en ninguna de las mochilas o en la inventario del Jugador"
+  "There's no place for item in hand in either backpack or player's inventory": "No hay espacio para el objeto en mano en ninguna de las mochilas o en la inventario del Jugador",
+  "Use the backpack directly to place or pick up its sleeping bag.": "Usa la mochila directamente para colocar o recoger su saco de dormir.",
+  "Use the primary linked backpack to place or pick up its sleeping bag.": "Usa la mochila principal vinculada para colocar o recoger su saco de dormir.",
+  "You can’t pick up the sleeping bag here.": "No puedes recoger el saco de dormir aquí."
  }
 }

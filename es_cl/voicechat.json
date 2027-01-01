@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Exceeding %s dB amplification may produce audio distortion and other issues!": "¡Exceder una amplificación de %s dB puede producir distorsión de audio y otros problemas!",
+  "Got a response in %s ms after %s attempts": "Se recibió una respuesta en %s ms después de %s intentos",
+  "If the voice chat icons next to player names should be visible": "Si los iconos del chat de voz al lado de los nombres de los jugadores deben ser visibles",
+  "If the voice chat icons on the HUD should be visible": "Si los iconos del chat de voz en la interfaz deben ser visibles",
+  "Please keep automatic microphone gain adjustment enabled to ensure consistent volume levels for everyone hearing you.": "Por favor, mantén activado el ajuste automático de ganancia del micrófono para asegurar niveles de volumen consistentes para todos los que te escuchen.",
+  "Press to play a test sound.": "Presiona para reproducir un sonido de prueba.",
+  "Some modules failed to load - Your Operating System might not be supported.": "Algunos módulos fallaron al cargar - Es posible que tu sistema operativo no sea compatible.",
+  "The time it takes for the microphone to deactivate when using push to talk.\nA value of 1 means 20 milliseconds, 2=40 ms, 3=60 ms, and so on.": "El tiempo que tarda el micrófono en desactivarse al usar pulsar para hablar.\nUn valor de 1 significa 20 milisegundos, 2=40 ms, 3=60 ms, y así sucesivamente."
+ }
+}

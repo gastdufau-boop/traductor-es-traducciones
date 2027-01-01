@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "/ttpadmin can only be run directly by a player.": "/ttpadmin solo puede ser ejecutado directamente por un jugador.",
+  "DisableMod list: checked mods suppress effects.": "Lista DisableMod: los mods marcados suprimen los efectos.",
+  "Disabled all teleport animations for %s player(s).": "Se desactivaron todas las animaciones de teletransporte para %s jugador(es).",
+  "Disabled command teleport animations for %s player(s).": "Se desactivaron las animaciones de teletransporte por comando para %s jugador(es).",
+  "Enabled teleport animations for %s player(s).": "Se activaron las animaciones de teletransporte para %s jugador(es).",
+  "Enter a valid non-negative distance.": "Ingresa una distancia válida que no sea negativa.",
+  "Minimum effect distance (blocks)": "Distancia mínima del efecto (bloques)",
+  "Minimum teleport animation distance set to %s blocks.": "Distancia mínima de animación de teletransporte establecida en %s bloques.",
+  "Minimum teleport animation distance: %s blocks.": "Distancia mínima de animación de teletransporte: %s bloques.",
+  "Mods excluded from teleport effects: %s": "Mods excluidos de los efectos de teletransporte: %s",
+  "No configurable mods are installed.": "No hay mods configurables instalados.",
+  "No mods are excluded from teleport effects.": "No hay mods excluidos de los efectos de teletransporte.",
+  "No mods match your search.": "Ningún mod coincide con tu búsqueda.",
+  "Only a player can open the admin settings.": "Solo un jugador puede abrir la configuración de administración.",
+  "Run mod exclusion commands directly, without /execute.": "Ejecuta los comandos de exclusión de mods directamente, sin /execute.",
+  "Saved the admin settings. Teleport effects are disabled for %s mod(s).": "Configuración de administración guardada. Los efectos de teletransporte están desactivados para %s mod(s).",
+  "Search mods by name or ID...": "Buscar mods por nombre o ID...",
+  "Teleport effects from %s are now disabled.": "Los efectos de teletransporte de %s ahora están desactivados.",
+  "Teleport effects from %s are now enabled.": "Los efectos de teletransporte de %s ahora están activados.",
+  "The admin settings session expired or is invalid. Run /ttpadmin again.": "La sesión de configuración de administración expiró o no es válida. Ejecuta /ttpadmin de nuevo.",
+  "The submitted settings contained an unknown mod.": "La configuración enviada contenía un mod desconocido.",
+  "TwilightTeleport Admin Settings": "Ajustes de administrador de TwilightTeleport",
+  "Use an installed mod ID, or a saved excluded ID when including: %s": "Usa un ID de mod instalado, o un ID excluido guardado al incluir: %s",
+  "World / Server Settings": "Ajustes del mundo / servidor",
+  "World / server settings saved.": "Configuración del mundo / servidor guardada.",
+  "Your client does not support the TwilightTeleport admin screen.": "Tu cliente no es compatible con la pantalla de administración de TwilightTeleport."
+ }
+}
