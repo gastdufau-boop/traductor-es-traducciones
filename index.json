@@ -5761,6 +5761,11 @@
    "revisadas": 0,
    "ia": 159
   },
+  "es_es/armorrebalance.json": {
+   "hash": "e0cab7a83edb3ef2",
+   "revisadas": 0,
+   "ia": 53
+  },
   "es_es/arphex.json": {
    "hash": "deb5232c441d9e51",
    "revisadas": 0,
@@ -5935,6 +5940,11 @@
    "hash": "801aaf6711533e21",
    "revisadas": 0,
    "ia": 26
+  },
+  "es_es/beeknight.json": {
+   "hash": "661cc165d143da96",
+   "revisadas": 0,
+   "ia": 29
   },
   "es_es/bellsandwhistles.json": {
    "hash": "c8146d5eeb6851ec",
@@ -6891,6 +6901,11 @@
    "revisadas": 0,
    "ia": 4
   },
+  "es_es/darkscythe.json": {
+   "hash": "22f93f79aa120baf",
+   "revisadas": 0,
+   "ia": 33
+  },
   "es_es/deafission.json": {
    "hash": "511082d3b26f7058",
    "revisadas": 0,
@@ -7261,6 +7276,11 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_es/endersword.json": {
+   "hash": "91836e1777141a52",
+   "revisadas": 0,
+   "ia": 33
+  },
   "es_es/ending_library.json": {
    "hash": "2be847981b93b259",
    "revisadas": 0,
@@ -7561,6 +7581,11 @@
    "revisadas": 0,
    "ia": 52
   },
+  "es_es/faded_conquest_2.json": {
+   "hash": "cdf86eeda7c88b30",
+   "revisadas": 0,
+   "ia": 195
+  },
   "es_es/fallen_traits.json": {
    "hash": "6a3668a96f212ffb",
    "revisadas": 0,
@@ -7701,6 +7726,11 @@
    "revisadas": 0,
    "ia": 43
   },
+  "es_es/forestarcher.json": {
+   "hash": "40be79bf2c6ed406",
+   "revisadas": 0,
+   "ia": 78
+  },
   "es_es/forge.json": {
    "hash": "6aa1f685cc8499c3",
    "revisadas": 0,
@@ -7760,6 +7790,11 @@
    "hash": "213b7690df346bd4",
    "revisadas": 0,
    "ia": 100
+  },
+  "es_es/frostfang.json": {
+   "hash": "bbcf7d7908039cb2",
+   "revisadas": 0,
+   "ia": 50
   },
   "es_es/frostworks.json": {
    "hash": "73e462b8e8fd1957",
@@ -7905,6 +7940,11 @@
    "hash": "af5ad63fe5476976",
    "revisadas": 0,
    "ia": 11
+  },
+  "es_es/godofmagician.json": {
+   "hash": "893b233c4cc74af4",
+   "revisadas": 0,
+   "ia": 617
   },
   "es_es/goety.json": {
    "hash": "7164227a4229ce12",
@@ -8100,6 +8140,11 @@
    "hash": "039dfada5f70df92",
    "revisadas": 0,
    "ia": 120
+  },
+  "es_es/hport.json": {
+   "hash": "27c458323c0beb90",
+   "revisadas": 0,
+   "ia": 564
   },
   "es_es/hpslib.json": {
    "hash": "955255dd6dd59af2",
@@ -8475,6 +8520,11 @@
    "hash": "cb179b4c5d8d40ac",
    "revisadas": 0,
    "ia": 1
+  },
+  "es_es/kyberlegacy.json": {
+   "hash": "a3fa11241ca66de6",
+   "revisadas": 0,
+   "ia": 1710
   },
   "es_es/l2archery.json": {
    "hash": "2f04a50d6c399e19",
@@ -9541,6 +9591,11 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_es/plenty_of_golems.json": {
+   "hash": "c529c342e480eabb",
+   "revisadas": 0,
+   "ia": 297
+  },
   "es_es/plonk.json": {
    "hash": "37f783ad59f59ca6",
    "revisadas": 0,
@@ -10406,6 +10461,11 @@
    "revisadas": 0,
    "ia": 2
   },
+  "es_es/swgc.json": {
+   "hash": "eed50356b4c3267f",
+   "revisadas": 0,
+   "ia": 192
+  },
   "es_es/swinginglanterns.json": {
    "hash": "8f6136f6c578af21",
    "revisadas": 0,
@@ -10981,6 +11041,11 @@
    "revisadas": 0,
    "ia": 92
   },
+  "es_es/wope.json": {
+   "hash": "cabbdb8c162d8a3e",
+   "revisadas": 0,
+   "ia": 33
+  },
   "es_es/world.json": {
    "hash": "ca34f2396fa1576b",
    "revisadas": 0,
@@ -11095,6 +11160,11 @@
    "hash": "13a5eef8111eafda",
    "revisadas": 0,
    "ia": 11
+  },
+  "es_es/zguns.json": {
+   "hash": "cbd38b88d46f975d",
+   "revisadas": 0,
+   "ia": 3104
   },
   "es_es/zume.json": {
    "hash": "75795b017aaff315",
